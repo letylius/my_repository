@@ -1,0 +1,230 @@
+
+Gurobi 13.0.0 (win64, gurobi_cl) logging started Thu Dec 18 10:33:39 2025
+
+Set parameter Username
+Set parameter LicenseID to value 2755574
+Set parameter LogFile to value "gurobi.log"
+Using license file C:\gurobi1300\gurobi.lic
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+Copyright (c) 2025, Gurobi Optimization, LLC
+
+Read LP format model from file modelo.lp
+Reading time = 0.00 seconds
+Objective: 3 rows, 6 columns, 7 nonzeros
+
+Using Gurobi shared library C:\gurobi1300\win64\bin\gurobi130.dll
+
+CPU model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Optimize a model with 3 rows, 6 columns and 7 nonzeros (Min)
+Model fingerprint: 0x325ae9b2
+Model has 3 linear objective coefficients
+Model has 1 quadratic constraint
+Variable types: 3 continuous, 3 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+00]
+  QMatrix range    [1e-02, 1e-02]
+  QLMatrix range   [1e+00, 2e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+03, 1e+03]
+  RHS range        [2e+03, 2e+03]
+Presolve removed 3 rows and 6 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 8 available processors)
+
+Solution count 1: 13075 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.307500000000e+04, best bound 1.307500000000e+04, gap 0.0000%
+
+Wrote result file 'solucion.sol'
+
+
+Gurobi 13.0.0 (win64, gurobi_cl) logging started Thu Dec 18 10:34:33 2025
+
+Set parameter Username
+Set parameter LicenseID to value 2755574
+Set parameter LogFile to value "gurobi.log"
+Using license file C:\gurobi1300\gurobi.lic
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+Copyright (c) 2025, Gurobi Optimization, LLC
+
+Read LP format model from file modelo.lp
+Reading time = 0.00 seconds
+Objective: 3 rows, 6 columns, 7 nonzeros
+
+Using Gurobi shared library C:\gurobi1300\win64\bin\gurobi130.dll
+
+CPU model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Optimize a model with 3 rows, 6 columns and 7 nonzeros (Min)
+Model fingerprint: 0x325ae9b2
+Model has 3 linear objective coefficients
+Model has 1 quadratic constraint
+Variable types: 3 continuous, 3 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+00]
+  QMatrix range    [1e-02, 1e-02]
+  QLMatrix range   [1e+00, 2e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+03, 1e+03]
+  RHS range        [2e+03, 2e+03]
+Presolve removed 3 rows and 6 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 8 available processors)
+
+Solution count 1: 13075 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.307500000000e+04, best bound 1.307500000000e+04, gap 0.0000%
+
+Wrote result file 'solucion.sol'
+
+
+Gurobi 13.0.0 (win64, gurobi_cl) logging started Thu Dec 18 10:37:39 2025
+
+Set parameter Username
+Set parameter LicenseID to value 2755574
+Set parameter LogFile to value "gurobi.log"
+Using license file C:\gurobi1300\gurobi.lic
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+Copyright (c) 2025, Gurobi Optimization, LLC
+
+Read LP format model from file modelo.lp
+Reading time = 0.00 seconds
+Objective: 3 rows, 6 columns, 7 nonzeros
+
+Using Gurobi shared library C:\gurobi1300\win64\bin\gurobi130.dll
+
+CPU model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Optimize a model with 3 rows, 6 columns and 7 nonzeros (Min)
+Model fingerprint: 0x325ae9b2
+Model has 3 linear objective coefficients
+Model has 1 quadratic constraint
+Variable types: 3 continuous, 3 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+00]
+  QMatrix range    [1e-02, 1e-02]
+  QLMatrix range   [1e+00, 2e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+03, 1e+03]
+  RHS range        [2e+03, 2e+03]
+Presolve removed 3 rows and 6 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 8 available processors)
+
+Solution count 1: 13075 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.307500000000e+04, best bound 1.307500000000e+04, gap 0.0000%
+
+Wrote result file 'solucion.sol'
+
+
+Gurobi 13.0.0 (win64, gurobi_cl) logging started Thu Dec 18 10:38:33 2025
+
+Set parameter Username
+Set parameter LicenseID to value 2755574
+Set parameter LogFile to value "gurobi.log"
+Using license file C:\gurobi1300\gurobi.lic
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+Copyright (c) 2025, Gurobi Optimization, LLC
+
+Read LP format model from file modelo.lp
+Reading time = 0.00 seconds
+Objective: 3 rows, 6 columns, 7 nonzeros
+
+Using Gurobi shared library C:\gurobi1300\win64\bin\gurobi130.dll
+
+CPU model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Optimize a model with 3 rows, 6 columns and 7 nonzeros (Min)
+Model fingerprint: 0x325ae9b2
+Model has 3 linear objective coefficients
+Model has 1 quadratic constraint
+Variable types: 3 continuous, 3 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+00]
+  QMatrix range    [1e-02, 1e-02]
+  QLMatrix range   [1e+00, 2e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+03, 1e+03]
+  RHS range        [2e+03, 2e+03]
+Presolve removed 3 rows and 6 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 8 available processors)
+
+Solution count 1: 13075 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.307500000000e+04, best bound 1.307500000000e+04, gap 0.0000%
+
+Wrote result file 'solucion.sol'
+
+
+Gurobi 13.0.0 (win64, gurobi_cl) logging started Thu Dec 18 10:41:14 2025
+
+Set parameter Username
+Set parameter LicenseID to value 2755574
+Set parameter LogFile to value "gurobi.log"
+Using license file C:\gurobi1300\gurobi.lic
+
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11.0 (26100.2))
+Copyright (c) 2025, Gurobi Optimization, LLC
+
+Read LP format model from file modelo.lp
+Reading time = 0.00 seconds
+Objective: 3 rows, 6 columns, 7 nonzeros
+
+Using Gurobi shared library C:\gurobi1300\win64\bin\gurobi130.dll
+
+CPU model: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 4 physical cores, 8 logical processors, using up to 8 threads
+
+Optimize a model with 3 rows, 6 columns and 7 nonzeros (Min)
+Model fingerprint: 0x325ae9b2
+Model has 3 linear objective coefficients
+Model has 1 quadratic constraint
+Variable types: 3 continuous, 3 integer (0 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 7e+00]
+  QMatrix range    [1e-02, 1e-02]
+  QLMatrix range   [1e+00, 2e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+03, 1e+03]
+  RHS range        [2e+03, 2e+03]
+Presolve removed 3 rows and 6 columns
+Presolve time: 0.00s
+Presolve: All rows and columns removed
+
+Explored 0 nodes (0 simplex iterations) in 0.00 seconds (0.00 work units)
+Thread count was 1 (of 8 available processors)
+
+Solution count 1: 13075 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.307500000000e+04, best bound 1.307500000000e+04, gap 0.0000%
+
+Wrote result file 'solucion.sol'
+
